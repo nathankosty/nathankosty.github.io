@@ -1,4 +1,4 @@
-[About Me](#about-me) | [Skills](#skills) | [Projects and Experiences](#projects-and-experiences) | [Resume](#resume) | [Reflection](#reflection)
+[About Me](#about-me) · [Skills](#skills) · [Projects and Experiences](#projects-and-experiences) · [Resume](#resume) · [Reflection](#reflection)
 
 ## About Me
 
@@ -13,7 +13,7 @@ I build data systems that people actually use. At QuVA Brightstream, that meant 
 
 The other half of my education is what makes that work useful. Philosophy taught me to weigh competing goods and defend a position against its strongest objection, and I bring the same discipline to technical trade-offs. As a teaching assistant, a university ambassador, and an ultimate captain, I've learned to explain hard ideas simply and to give feedback that helps people improve. Together, these give me the skill to build reliable systems and the judgment and communication to make sure they solve the right problem.
 
-[GitHub](https://github.com/nathankosty) | [LinkedIn](https://www.linkedin.com/in/nathan-kostynick-182200356) | [nathankosty@gmail.com](mailto:nathankosty@gmail.com)
+[GitHub](https://github.com/nathankosty) · [LinkedIn](https://www.linkedin.com/in/nathan-kostynick-182200356) · [nathankosty@gmail.com](mailto:nathankosty@gmail.com)
 
 ## Skills
 
