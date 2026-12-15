@@ -38,19 +38,19 @@ The other half of my education is what makes that work useful. Philosophy taught
 
 ### GreenStep Cities Staff Dashboard (CISC480 Capstone)
 
-*Team of three, Fall 2026. My role: I contributed to every part of the project, including the data pipeline, the color parser, the dashboard, the API, and the PDF reports.*
+*Team of three, Fall 2026. My role: I contributed to every part of the project, including the data pipeline, the color parser, the dashboard, and the PDF reports.*
 
-![Diagram of the GreenStep data flow: the master Excel file goes through a cleaning and color parser into a SQLite database, which feeds a Streamlit dashboard, a FastAPI JSON API, and PDF reports](assets/img/greenstep-pipeline-diagram.png)
+![Diagram of the GreenStep data flow: the master Excel file goes through a cleaning and color parser into a SQLite database, which feeds a Streamlit dashboard and PDF reports](assets/img/greenstep-pipeline-diagram.png)
 
-*How data moves through the system we built, from the program's Excel file to the dashboard, API, and reports.*
+*How data moves through the system we built, from the program's Excel file to the dashboard and reports.*
 
-**Keywords:** Python, Pandas, SQLite, Streamlit, FastAPI, data pipeline, stakeholder requirements, Agile, sustainability
+**Keywords:** Python, Pandas, SQLite, Streamlit, data pipeline, stakeholder requirements, Agile, sustainability
 
 **Situation.** GreenStep Cities is a Minnesota sustainability program that tracks about 140 metrics for 44 cities in one master Excel file. Our client needed a way for staff to explore and compare city data without digging through that file. We turned the client's stakeholder requirements into user stories and built the tool in two-week Agile sprints.
 
 **Obstacle.** Part of the file's meaning lived in its colors. Staff mark data quality with 5 cell colors across more than 3,300 cells, flagging values that are outdated or can't be compared between cities. A database can't read colors, and dropping them would let bad values into city comparisons. The tool also had to stay free and easy to maintain after we graduated.
 
-**Action.** We built a data pipeline in Python and Pandas that rebuilds a SQLite database from the master file on every refresh, and wrote a parser that converts each cell color into a database flag. On top of that we built a Streamlit dashboard; a read-only JSON API with FastAPI, so the program's public Tableau dashboard and partners can pull clean data without emailed spreadsheets; and automated PDF progress reports for all 34 reporting cities.
+**Action.** We built a data pipeline in Python and Pandas that rebuilds a SQLite database from the master file on every refresh, and wrote a parser that converts each cell color into a database flag. On top of that we built a Streamlit dashboard and automated PDF progress reports for all 34 reporting cities.
 
 **Result.** Staff kept their spreadsheet workflow, and flagged values stay out of comparisons. The PDF reports replace the per-city reports staff used to assemble by hand. Our client was very happy with how the tool works, and the project is set up for the next capstone team to add a data import feature and polish the interface.
 
